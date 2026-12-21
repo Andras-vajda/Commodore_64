@@ -4,11 +4,17 @@ Archivio completo dei codici sorgente, dei listati, dei binari pronti all'uso e 
 
 > **M.A.W. 1968**, *Retroprogramming: Commodore 64 — Architettura, linguaggi, combinatoria e Assembly 6502/6510* (`Retroprogramming_C64.pdf`).
 
-Il volume costituisce il terzo pilastro della trilogia aperta dai *Prolegomeni* e dalla raccolta *A Titolo Provvisorio* (`ATP.pdf`). Tutti i testi in PDF sono disponibili nella cartella pubblica su Google Drive.
+Il volume costituisce il terzo pilastro della trilogia aperta dai *Prolegomeni* (Rev. 0.91) e dall'opera madre *A Titolo Provvisorio* (`ATP.pdf`). Tutti i testi in PDF sono disponibili nella cartella pubblica su Google Drive.
 
 * **Volumi e articoli (Google Drive):** <https://tinyurl.com/33kysmuc>
 
 * **Repository generale (GitHub):** <https://tinyurl.com/22d3n6nt>
+
+## Nota filologica sui sorgenti
+
+I listati Assembly, COMAL 80 e BASIC V2 dell'Autore risalenti agli anni Ottanta qui presentati sono filologicamente fedeli agli originali. Essi sono stati recuperati direttamente dai floppy disk dell'epoca (1984–1989 circa) letti su drive 1541 mediante cavo `X1541` autocostruito e *Star Commander* in ambiente DOS, quindi importati in *CBM prg Studio* con gli stretti adattamenti sintattici indispensabili (conversione delle direttive da *Turbo Assembler*, codici di controllo schermo di *CBM prg Studio* e poco altro). Lungi dal costituire uno sterile esercizio a ritroso condotto con le competenze del terzo millennio, questi sorgenti offrono una fedele stratigrafia della *forma mentis* e dell'apprendimento dell'arte della programmazione nel momento culminante dell'home computing: una lezione concreta da trasmettere ai lettori, assieme a una genuina passione rimasta, questa sì, inalterata nei decenni.
+
+**Postilla sul nucleo concettuale.** Le idee di base, le trasformazioni, gli invarianti, gli algoritmi e le procedure risalgono direttamente agli anni Ottanta. La presentazione matematica nel volume è naturalmente più elegante, estesa, arricchita, accorpata, resa omogenea e sviluppata in profondità grazie ai nuovi strumenti, laddove all'epoca si disponeva soltanto di *ASCII-math* (o *mAtSCII*, che dir si voglia) e di molta immaginazione. Tuttavia, la parte *core* — quella fondante — era già estremamente chiara fin dai primi *thread* su FIDOnet.
 
 ## Contenuto dell'archivio (`Retroprogramming_C64.zip`)
 
