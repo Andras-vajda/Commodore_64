@@ -4,7 +4,7 @@ Archivio completo dei codici sorgente, dei listati, dei binari pronti all'uso e 
 
 > **M.A.W. 1968**, *Retroprogramming: Commodore 64 — Architettura, linguaggi, combinatoria e Assembly 6502/6510* (`Retroprogramming_C64.pdf`).
 
-Il volume costituisce il terzo pilastro della trilogia aperta dai *Prolegomeni* (Rev. 0.91) e dall'opera madre *A Titolo Provvisorio* (`ATP.pdf`). Tutti i testi in PDF sono disponibili nella cartella pubblica su Google Drive.
+Il volume costituisce il terzo pilastro della trilogia aperta dai *Prolegomeni* e dalla raccolta *A Titolo Provvisorio* (`ATP.pdf`). Tutti i testi in PDF sono disponibili nella cartella pubblica su Google Drive.
 
 * **Volumi e articoli (Google Drive):** <https://tinyurl.com/33kysmuc>
 
