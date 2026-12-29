@@ -161,7 +161,7 @@ gli invarianti, gli algoritmi e le procedure risalgono direttamente agli
 anni Ottanta. La presentazione matematica nel volume è naturalmente più
 elegante, estesa, arricchita, accorpata, resa omogenea e sviluppata in
 profondità grazie ai nuovi strumenti, laddove all'epoca si disponeva
-soltanto di *ASCII-math* (o *mAtSCII*, che dir si voglia) e di molta
+soltanto di *ASCII-math* (o *mAthSCII*, che dir si voglia) e di molta
 immaginazione. Tuttavia, la parte *core* — quella fondante — era già
 estremamente chiara fin dai primi *thread* su FIDOnet.
 
