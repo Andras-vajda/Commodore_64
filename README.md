@@ -1,7 +1,5 @@
 # Retroprogramming · Commodore 64 e Assembly a 8 bit
 
-**M.A.W. 1968**, aka András Vajda (Daniele Lanzillo)
-
 Questo repository raccoglie i materiali che accompagnano il volume
 *Retroprogramming: Commodore 64* e i tre manuali di *Introduzione alla
 (retro)programmazione Assembly 8 bit*.
